@@ -1,0 +1,36 @@
+document.addEventListener('DOMContentLoaded', () => {
+    // Get all necessary elements from the HTML
+    const continueButton = document.getElementById('continue-button');
+    const greetingSection = document.getElementById('greeting-section');
+    const letterSection = document.getElementById('letter-section');
+    const photoRevealButton = document.getElementById('photo-reveal-button');
+    const photoSection = document.getElementById('photo-section');
+
+    // --- Interaction 1: Reveal Letter when 'continue' is clicked ---
+    continueButton.addEventListener('click', () => {
+        // 1. Hide the greeting section
+        greetingSection.classList.add('hidden');
+        
+        // Wait for the fade-out to complete (1 second, matching CSS transition)
+        setTimeout(() => {
+            // Completely remove greeting from layout
+            greetingSection.style.display = 'none'; 
+
+            // 2. Show the letter content
+            letterSection.classList.remove('hidden');
+            letterSection.classList.add('visible');
+        }, 1000); 
+    });
+
+    // --- Interaction 2: Reveal Photos when 'photo' button is clicked ---
+    photoRevealButton.addEventListener('click', () => {
+        // 1. Show the photo section
+        photoSection.classList.remove('hidden');
+        photoSection.classList.add('visible');
+
+        // 2. Change the button state
+        photoRevealButton.disabled = true;
+        photoRevealButton.textContent = 'Photos Revealed!';
+        photoRevealButton.style.backgroundColor = '#90A4AE'; 
+    });
+});

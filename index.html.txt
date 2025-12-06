@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Note For You</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div id="container">
+
+        <div id="greeting-section">
+            <h1>Hi there! 👋</h1>
+            <button id="continue-button">Click here to continue...</button>
+        </div>
+
+        <div id="letter-section" class="hidden">
+            <div class="letter-content">
+                <h2>dearest nakshie,</h2>
+                <p> i made this palanca for you to congratulate you on your successful rest and vacation with God. CONGRAAATS! YOU MADE IT. i may not be there physically, but do know that im always with you like how He is always there for all of us. i hope u learned something new and i hope it brought u closer to Him. may you seek HIs guidance not only in times of joy, but also in sorrow.</p>
+                <p>This little interactive note is just a small way to say thank you for being you and congratulating you for your successful retreat. There's one more thing I want to show you at the end...</p>
+                <p>Sincerely,</p>
+                <p>**[pretty mowm]**</p>
+                <hr>
+
+                <button id="photo-reveal-button">Click here for photos! 📸</button>
+            </div>
+
+            <div id="photo-section" class="hidden">
+                <h3>Some Moments We've Shared:</h3>
+                <div class="photo-gallery">
+                    <div class="https://i.pinimg.com/474x/06/f8/7e/06f87e1c2d2e233cf2787e8457f16db9.jpg">Photo 1</div>
+                    <div class="https://i.pinimg.com/1200x/2f/62/07/2f6207807a8e7c216a2843ea73d516cb.jpg">Photo 2</div>
+                    <div class="https://cdn.florista.ph/uploads/product/floristaph/2742_53_2742.webp">Photo 3</div>
+                    </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

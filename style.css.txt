@@ -1,0 +1,100 @@
+/* Pastel Blue Background & Base Font */
+body {
+    background-color: #E0F7FA; /* Very light pastel blue */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+#container {
+    background-color: #FFFFFF; /* White background for the 'letter' */
+    padding: 40px 60px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 650px;
+    width: 90%;
+    text-align: center;
+}
+
+/* --- Transition Classes (Key for Interactivity) --- */
+.hidden {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    padding: 0;
+    /* Smooth transition for appearance/disappearance */
+    transition: opacity 1s ease-in-out, max-height 1s ease-in-out, padding 1s ease-in-out; 
+}
+
+.visible {
+    opacity: 1;
+    max-height: 2000px; /* Large value to ensure content fits */
+    padding: 10px 0;
+}
+/* ------------------------------------------------ */
+
+/* Button Styling */
+button {
+    background-color: #80CBC4; /* Soft teal/blue */
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #4DB6AC;
+}
+
+/* Letter Content Styling */
+.letter-content {
+    text-align: left;
+    line-height: 1.6;
+    color: #333;
+}
+
+h2 {
+    color: #00838F;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #B2EBF2;
+    margin: 30px 0;
+}
+
+/* Photo Gallery Styling */
+#photo-section {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.photo-gallery {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.photo-placeholder {
+    width: 150px;
+    height: 150px;
+    background-color: #B2EBF2; /* Placeholder color */
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9em;
+    color: #00838F;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
